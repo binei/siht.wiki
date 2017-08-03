@@ -1,0 +1,17 @@
+Aplikacija je dokaj preprosta. Najprej na prvi strani (hello-world.php) izdelate svoj kviz, pogledate v bazo kakšen je ID_KVIZA ter v druga.php v 332 vrstici spremenljivki $kvizID nastavite vrednost, ki pripada kvizu, ki ga želite objaviti.
+Sama grafika kviza se lahko spreminja, pomembno je le ,da imajo polja, v katere se katera se kasneje avtomatsko izpise kviz pravilne ID-je.
+
+ID-ji, ki jih mora imeti html dokument, v katerih se nahaja vas kviz:
+-#naslov – je polje v katerem se bo pojavilo ime vašega kviza
+- #krogci – tukaj se ustvari toliko elementov s številkami, kot je vprašanj in sicer v predelu kjer je pasica
+-#vprasaj – tukaj se izpise vase vprašanje
+-#moznost – tukaj se izpišejo možni odgovori za zgornje vprašanje (s pripadajočimi gumbi)
+
+Kviz mora prav tako vsebovati tri gumbe in sicer moraj biti to gumbi z ID-ji:
+-#naprej
+-#nazaj
+-#zakljuci
+vsi ti gumbi se avtomatsko omogočajo in onemogočajo glede na stran na kateri se nahajamo, prav tako uporabnik ne mora kviza zaključiti, preden odgovori na vsa vprašanja.
+-#vnosvsajenega  naj bo paragraf, ki bo uporabnika sproti obveščal o vseh sprotnih stvareh ki jih mora vedeti (vedno je potrebno izbrati vsaj en odgovor, kviz morate rešiti v celoti, ipd).
+
+Ko se kviz zaključi, uporabnika preusmeri na stran ocenikviz.php, kjer se mu izpiše število osvojenih točk. 
