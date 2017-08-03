@@ -12,7 +12,7 @@ Kviz mora prav tako vsebovati tri gumbe in sicer moraj biti to gumbi z ID-ji:
 - #nazaj
 - #zakljuci
 vsi ti gumbi se avtomatsko omogočajo in onemogočajo glede na stran na kateri se nahajamo, prav tako uporabnik ne mora kviza zaključiti, preden odgovori na vsa vprašanja.
-- #vnosvsajenega  naj bo paragraf, ki bo uporabnika sproti obveščal o vseh sprotnih stvareh ki jih mora vedeti (vedno je potrebno izbrati vsaj en odgovor, kviz morate rešiti v celoti, ipd).
+-#vnosvsajenega  naj bo paragraf, ki bo uporabnika sproti obveščal o vseh sprotnih stvareh ki jih mora vedeti (vedno je potrebno izbrati vsaj en odgovor, kviz morate rešiti v celoti, ipd).
 
 Ko se kviz zaključi, uporabnika preusmeri na stran ocenikviz.php, kjer se mu izpiše število osvojenih točk. 
 za izdelavo potrebujete cisto vse datoteke, za samo delovanje pa lahko (in je tudi zaželjeno) izbrišete odvečne datoteki in sicer:
@@ -21,5 +21,4 @@ za izdelavo potrebujete cisto vse datoteke, za samo delovanje pa lahko (in je tu
 - savekviz.php
 
 Kviz pa se lahko priredi tudi v drugačne oblike, se spremeni barve, zamenja slike, itd. pomembno je le, da imajo polja prave ID-je saj bo le tako skripta (skripta22.js) delovala pravilno in le tako bo kviz deloval. Za kakšne večje spremembe npr. odgovore spremeniti iz radio button-ov v navadne gumbe… pa so potrebni nekoliko večji popravki tudi v skripti.
-
-
+V sami kodi je tudi nekaj skritih ( zakomentiranih ) gumbov, za katere obstajajo funkcije, ki npr. izpišejo vsa vprašanja tega kviza v konzolo, ali pa preverijo število zbranih točk itd. Načeloma te gumbi niso mišljeni za prikaz končnemu uporabniku temveč le za olajšanje dela pri spreminjanju ali popravljanju kode.
