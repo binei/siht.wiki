@@ -3,7 +3,7 @@ Sama grafika kviza se lahko spreminja, pomembno je le ,da imajo polja, v katere 
 
 ID-ji, ki jih mora imeti html dokument, v katerih se nahaja vas kviz:
 -#naslov – je polje v katerem se bo pojavilo ime vašega kviza
-- #krogci – tukaj se ustvari toliko elementov s številkami, kot je vprašanj in sicer v predelu kjer je pasica
+-#krogci – tukaj se ustvari toliko elementov s številkami, kot je vprašanj in sicer v predelu kjer je pasica
 -#vprasaj – tukaj se izpise vase vprašanje
 -#moznost – tukaj se izpišejo možni odgovori za zgornje vprašanje (s pripadajočimi gumbi)
 
