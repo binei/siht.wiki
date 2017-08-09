@@ -7,7 +7,7 @@ povsod kjer se uporablja baza je tudi potrebno prilagoditi naslednje vrstice:
 - $database = "c9";
 - $dbport = 3306;
 
-na bazo, ki jo želite uporabljati.
+na bazo, ki jo želite uporabljati.te podatke potrebujejo: druga.php, db.php, savekviz.php,izpisi.php,ocenikviz.php.
 
 Na prvi strani (hello-world.php) izdelate svoj kviz, pogledate v bazo kakšen je ID_KVIZA ter v druga.php v 333 vrstici spremenljivki $kvizID nastavite vrednost, ki pripada kvizu, ki ga želite objaviti.
 Sama grafika kviza se lahko spreminja, pomembno je le ,da imajo polja, v katere se katera se kasneje avtomatsko izpise kviz pravilne ID-je.
