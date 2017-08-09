@@ -1,11 +1,11 @@
 Aplikacija je dokaj preprosta. Najprej je potrebno zagnati dokument z imenom:db.php le ta bo ustvaril podatkovno bazo, ki jo aplikacija potrebuje za delovanje. 
 povsod kjer se uporablja baza je tudi potrebno prilagoditi naslednje vrstice:
 
-$servername = getenv('IP');
-$username = getenv('C9_USER');
-$password = "";
-$database = "c9";
-$dbport = 3306;
+- $servername = getenv('IP');
+- $username = getenv('C9_USER');
+- $password = "";
+- $database = "c9";
+- $dbport = 3306;
 
 na bazo, ki jo želite uporabljati.
 
