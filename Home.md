@@ -32,5 +32,3 @@ za izdelavo potrebujete cisto vse datoteke, za samo delovanje pa lahko (in je tu
 
 Kviz pa se lahko priredi tudi v drugačne oblike, se spremeni barve, zamenja slike, itd. pomembno je le, da imajo polja prave ID-je saj bo le tako skripta (skripta22.js) delovala pravilno in le tako bo kviz deloval. Za kakšne večje spremembe npr. odgovore spremeniti iz radio button-ov v navadne gumbe… pa so potrebni nekoliko večji popravki tudi v skripti.
 V sami kodi je tudi nekaj skritih ( zakomentiranih ) gumbov, za katere obstajajo funkcije, ki npr. izpišejo vsa vprašanja tega kviza v konzolo, ali pa preverijo število zbranih točk itd. Načeloma te gumbi niso mišljeni za prikaz končnemu uporabniku temveč le za olajšanje dela pri spreminjanju ali popravljanju kode.
-
-na zadnji strani (ocenikviz.php) sem dodal tudi 4 polja ime, priimek, email in telefon, ki zaenkrat se nimajo funkcije, vendar bodo v prihodnje sluzila temu, da se tistemu,ki je resil kviz njegov rezultat posreduje na email naslov.
