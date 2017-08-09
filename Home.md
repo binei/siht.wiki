@@ -1,4 +1,4 @@
-Aplikacija je dokaj preprosta. Najprej na prvi strani (hello-world.php) izdelate svoj kviz, pogledate v bazo kakšen je ID_KVIZA ter v druga.php v 333 vrstici spremenljivki $kvizID nastavite vrednost, ki pripada kvizu, ki ga želite objaviti.
+Aplikacija je dokaj preprosta. Najprej je potrebno zagnati dokument z imenom:db.php le ta bo ustvaril podatkovno bazo, ki jo aplikacija potrebuje za delovanje, nato na prvi strani (hello-world.php) izdelate svoj kviz, pogledate v bazo kakšen je ID_KVIZA ter v druga.php v 333 vrstici spremenljivki $kvizID nastavite vrednost, ki pripada kvizu, ki ga želite objaviti.
 Sama grafika kviza se lahko spreminja, pomembno je le ,da imajo polja, v katere se katera se kasneje avtomatsko izpise kviz pravilne ID-je.
 
 ID-ji, ki jih mora imeti html dokument, v katerih se nahaja vas kviz:
