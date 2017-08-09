@@ -10,7 +10,6 @@ ID-ji, ki jih mora imeti html dokument, v katerih se nahaja vas kviz:
 Kviz mora prav tako vsebovati tri gumbe in sicer moraj biti to gumbi z ID-ji:
 - #naprej
 - #nazaj
-- #zakljuci
 vsi ti gumbi se avtomatsko omogočajo in onemogočajo glede na stran na kateri se nahajamo, prav tako uporabnik ne mora kviza zaključiti, preden odgovori na vsa vprašanja.
 -#vnosvsajenega  naj bo paragraf, ki bo uporabnika sproti obveščal o vseh sprotnih stvareh ki jih mora vedeti (vedno je potrebno izbrati vsaj en odgovor, kviz morate rešiti v celoti, ipd).
 
